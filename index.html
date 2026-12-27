@@ -1,0 +1,590 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu presente para Kalyne 💙</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --azul: #a9d9ff;
+    --azul-escuro: #3988cc;
+    --azul-claro: #e8f5ff;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #c4e6ff, #e9f6ff, #d5edff);
+    color: #426c91;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+}
+
+.inicio {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.inicio h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(3rem, 9vw, 5.5rem);
+    color: #438fce;
+    text-shadow: 0 3px 10px #ffffff;
+    margin-bottom: 15px;
+}
+
+.inicio p {
+    font-size: 1rem;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    background: linear-gradient(135deg, #6db6ed, #3988cc);
+    color: white;
+    border: 2px solid #ffffff;
+    padding: 17px 35px;
+    font-size: 1.05rem;
+    border-radius: 50px;
+    box-shadow: 0 8px 25px #6aa9d555;
+    transition: .3s;
+}
+
+.botao:hover {
+    transform: scale(1.06);
+    box-shadow: 0 10px 30px #5e9fda88;
+}
+
+.decoracao {
+    position: absolute;
+    font-size: 30px;
+    opacity: .5;
+    animation: flutuar 5s infinite ease-in-out;
+    pointer-events: none;
+}
+
+@keyframes flutuar {
+    0%,100% { transform: translateY(0) rotate(-5deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+#presente {
+    display: none;
+    padding-bottom: 80px;
+}
+
+.carta-area {
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.titulo-secao {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2.5rem, 7vw, 4rem);
+    color: #438fce;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.envelope {
+    max-width: 750px;
+    margin: auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 40px #6b9ec733;
+    border: 1px solid #ffffff;
+}
+
+.envelope-topo {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.carta {
+    font-size: 15px;
+    line-height: 2;
+    color: #4d6680;
+    text-align: left;
+    white-space: normal;
+}
+
+.carta p {
+    margin-bottom: 20px;
+}
+
+.assinatura {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    text-align: center;
+    color: #438fce;
+    margin-top: 30px;
+}
+
+.eu-te-amo {
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(4rem, 13vw, 8rem);
+    font-weight: bold;
+    color: #3988cc;
+    text-shadow: 0 5px 15px #ffffff;
+    margin: 45px 0;
+    animation: pulsar 2s infinite ease-in-out;
+}
+
+@keyframes pulsar {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.04); }
+}
+
+.galeria {
+    margin: 50px auto;
+}
+
+.galeria h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2.5rem, 7vw, 4rem);
+    color: #438fce;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.fotos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.foto {
+    background: white;
+    padding: 12px;
+    border-radius: 15px;
+    box-shadow: 0 7px 25px #6598bd33;
+    transition: .3s;
+}
+
+.foto:hover {
+    transform: translateY(-5px) rotate(1deg);
+}
+
+.foto img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.foto p {
+    text-align: center;
+    padding: 12px 5px 3px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.6rem;
+    color: #438fce;
+}
+
+.motivos {
+    margin: 60px auto;
+}
+
+.motivos h2 {
+    font-family: 'Dancing Script', cursive;
+    text-align: center;
+    font-size: clamp(2.5rem, 7vw, 4rem);
+    color: #438fce;
+    margin-bottom: 30px;
+}
+
+.lista-motivos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.motivo {
+    background: #ffffffcc;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 6px 20px #609bc522;
+    transition: .3s;
+}
+
+.motivo:hover {
+    transform: translateY(-5px);
+}
+
+.motivo span {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.motivo p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.final {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.final h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(3rem, 9vw, 5rem);
+    color: #3988cc;
+}
+
+.final p {
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.rodape {
+    text-align: center;
+    padding: 25px;
+    color: #6594b7;
+    font-size: 13px;
+}
+
+.flor {
+    position: fixed;
+    top: -50px;
+    z-index: 10;
+    pointer-events: none;
+    animation: cair linear forwards;
+}
+
+@keyframes cair {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width:600px) {
+    .container {
+        padding: 15px;
+    }
+
+    .envelope {
+        padding: 20px 17px;
+    }
+
+    .carta {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .foto img {
+        height: 280px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="inicio" id="inicio">
+
+    <div class="decoracao" style="top:10%;left:8%">🩵</div>
+    <div class="decoracao" style="top:20%;right:10%">🧸</div>
+    <div class="decoracao" style="bottom:15%;left:12%">🪻</div>
+    <div class="decoracao" style="bottom:20%;right:8%">💙</div>
+
+    <h1>Para minha princesa Kalyne</h1>
+
+    <p>
+        Eu fiz esse presente com todo meu carinho e meu coração
+        e gostaria muito que você pudesse receber ele.
+    </p>
+
+    <button class="botao" onclick="abrirPresente()">
+        Abrir meu presente 💙
+    </button>
+
+</section>
+
+<main id="presente">
+
+<div class="container">
+
+<section class="carta-area">
+
+    <h2 class="titulo-secao">Uma cartinha para você 🩵</h2>
+
+    <div class="envelope">
+
+        <div class="envelope-topo">💙 🪻 🧸 🪻 💙</div>
+
+        <div class="carta">
+
+            <p>
+            Kalyne , minha princesa eu quero muito te dizer que você é a melhor coisa que aconteceu na minha vida , desde do dia em que eu te vi eu ja me apaixonei e quando a gente começou a ficar mais próximos eu percebi que você é a garota que deus enviou pra mim e que você apareceu na hora certa quando eu ja tava me afundando no caminho errado e voltado a me misturar com pessoas erradas mas você apareceu e junto com minha mãe me salvou e você me fez acreditar no amor , e eu amo cada detalhe seu principalmente o seu olhar , seu sorriso, seu jeito de sempre se preocupar comigo, seu cabelo , tudo em você , você é doce como um chocolate branco , você é linda como um lírio azul e ainda faltam 3 anos pra sua mãe liberar você pra namorar e talvez ela libere antes desse 3 anos e eu vou entregar um buquê de lírios para o meu delírio
+            </p>
+
+            <p>
+            Eu sei que eu não sou o melhor cara do mundo e reconheço todos os vacilos que eu dei com você e fiz com que esses vacilos fizessem que você se afastar de mim , você ja me deu várias e várias chances e entre todas elas eu recebi uma última e nela que você vai ver que eu nunca mas vou precisar pedir uma chance pra você e você nunca mais vai precisar ceder seu lado, eu não queria ter estragado seu natal e nem quero privar você de sair e se divertir com suas amigas , eu so quero ver você feliz e eu daria o meu máximo so pra ver você feliz , a essa altura você ja ta muito desgastada emocionalmente e também cansou de cobrar de mim , cansou de tentar me entender , me perdoe por isso você é meu primeiro amor e nunca tive nenhuma experiência com relacionamento , e eu não quero que você se esforce pra entender isso mas eu gostaria muito de poder realizar meu sonho de casar com você e poder construir uma família ao seu lado
+            </p>
+
+            <p>
+            Você ultimamente ta muito afastada e distante de mim , não me manda mas muita mensagem , some o dia todo , tem suas responsabilidades pra poder cumprir que é arrumar sua casa e cuidar do seu irmãozinho pequeno nicolas e eu sei que foi consequência dos meu próprios atos , pra você é impossível reconstruir aquele apego e aquele carinho que você tinha por mim mas dependendo de mim eu vou mudar esse seu pensamento , agora eu so gostaria muito de poder ver e estar ao seu lado , eu daria qualquer coisa so pra poder ficar ao seu lado eu passaria horas so vendo você e escutando sua voz , você é toda perfeitinha amor que eu conto todo dia pra minha mãe como você é e como eu quero poder estar ao seu lado pra sempre
+            </p>
+
+            <p>
+            Você se desapegou muito de mim meu amor eu entendo isso e você sempre tenta não brigar e nem ficar de brava comigo mas eu sempre acabo estragando tudo e eu me sinto um lixo e eu sinto ódio de mim mesmo por causa disso , eu so quero poder estar ao seu lado pra sempre e a gente ainda é jovem e eu sei que vai ter momentos bons e momentos difíceis, e a gente ta em um momento difícil agora e eu so quero estar com você em todos os momentos quando eu estou com você é como se eu estivesse me curando de todas as dores que eu sinto , você é muito importante e especial pra mim por isso saiba que eu nunca vou desistir de você , vou reconstruir aquele apego e aquele carinho tudo no seu tempo , eu não quero ficar so em palavras eu quero demonstrar isso com minhas atitudes e mudar e ser melhor
+            </p>
+
+            <p>
+            Eu quero muito que seja você minha princesa e eu não quero mais ninguém se não for você , eu não tenho olhos mas pra nenhuma garota se não for você por isso eu peço perdão por todas as vezes que eu magoei você amor , você foi a primeira garota pela qual eu realmente me apaixonei e eu quero que seja a primeira e a última, e poder ficar ao seu lado pra todo sempre
+            </p>
+
+            <p>
+            Doi muito saber que você não é mais que nem antes comigo mas eu sei que foi tudo minha culpa , agora você me ignora e não tem mas aquela msm vontade de conversar comigo mas eu recuperar custe o que custar e demore o tempo que for
+            </p>
+
+            <p>
+            amor e sobre a minha ansiedade eu to tentando cuidar no máximo dela quando você some sem mandar mensagem ou me avisar eu acabo tendo uma crise e eu fico chorando e me desespero muito rápido e começo a mandar mensagem descontroladamente mas não é porque eu pensei que você deixou de mim amar e sim porque ela bate e eu fico mal mas eu to cuidando ao máximo pra isso não acontecer mais ta bom , eu te amo muito minha princesa 🫶 ❤️
+            </p>
+
+            <p>
+            Você é tudo pra mim amor espero que você esteja bem agora e que se você pudesse voltar a falar comigo eu to muito preocupado com você , eu termino aqui declarando tudo o que eu sinto por você
+            </p>
+
+            <p>
+            Eu fiz esse presente com todo meu carinho e meu coração e eu gostaria muito que você pudesse receber ele amor da minha vida
+            </p>
+
+            <p>
+            Eu te amoooooooooo muitooooooooo minha princesa e vou te amar pra todo o sempre
+            </p>
+
+        </div>
+
+        <div class="assinatura">
+            Com todo meu amor 💙
+        </div>
+
+        <div class="envelope-topo" style="margin-top:20px">
+            🪻 🧸 💙 🧸 🪻
+        </div>
+
+    </div>
+
+</section>
+
+<div class="eu-te-amo">
+    EU TE AMO 💙
+</div>
+
+<section class="galeria">
+
+    <h2>Minha princesa 🩵</h2>
+
+    <div class="fotos">
+
+        <!-- TROQUE os arquivos pelos nomes das fotos dela -->
+
+        <div class="foto">
+            <img src="kalyne1.jpg" alt="Foto da Kalyne">
+            <p>Minha menina linda 💙</p>
+        </div>
+
+        <div class="foto">
+            <img src="kalyne2.jpg" alt="Foto da Kalyne">
+            <p>Meu lírio azul 🪻</p>
+        </div>
+
+        <div class="foto">
+            <img src="kalyne3.jpg" alt="Foto da Kalyne">
+            <p>Minha princesa 🩵</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="galeria">
+
+    <h2>Nossas lembranças 💙</h2>
+
+    <div class="fotos">
+
+        <!-- TROQUE os arquivos pelos nomes das fotos de vocês -->
+
+        <div class="foto">
+            <img src="nos1.jpg" alt="Foto de nós dois">
+            <p>Eu e você ❤️</p>
+        </div>
+
+        <div class="foto">
+            <img src="nos2.jpg" alt="Foto de nós dois">
+            <p>Meu lugar favorito 💙</p>
+        </div>
+
+        <div class="foto">
+            <img src="nos3.jpg" alt="Foto de nós dois">
+            <p>Uma lembrança nossa 🩵</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="motivos">
+
+    <h2>10 coisas que eu amo em você 💙</h2>
+
+    <div class="lista-motivos">
+
+        <div class="motivo">
+            <span>🩵</span>
+            <p>Seu olhar que me deixa apaixonado toda vez que olho pra você.</p>
+        </div>
+
+        <div class="motivo">
+            <span>😊</span>
+            <p>Seu sorriso que deixa meus dias muito melhores.</p>
+        </div>
+
+        <div class="motivo">
+            <span>🪻</span>
+            <p>Seu cabelo e cada detalhe que existe em você.</p>
+        </div>
+
+        <div class="motivo">
+            <span>🤍</span>
+            <p>Seu jeito doce que me faz lembrar chocolate branco.</p>
+        </div>
+
+        <div class="motivo">
+            <span>🫶</span>
+            <p>Seu jeito de sempre se preocupar comigo.</p>
+        </div>
+
+        <div class="motivo">
+            <span>🧸</span>
+            <p>Seu jeitinho de ser e de ficar toda perfeitinha.</p>
+        </div>
+
+        <div class="motivo">
+            <span>💙</span>
+            <p>Sua voz que eu poderia passar horas escutando.</p>
+        </div>
+
+        <div class="motivo">
+            <span>🌷</span>
+            <p>Sua beleza que me encantou desde o dia em que te vi.</p>
+        </div>
+
+        <div class="motivo">
+            <span>✨</span>
+            <p>O jeito que você me fez acreditar no amor de verdade.</p>
+        </div>
+
+        <div class="motivo">
+            <span>❤️</span>
+            <p>Você inteira, cada detalhe seu e a pessoa maravilhosa que você é.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="final">
+
+    <h2>Meu lírio azul 🪻</h2>
+
+    <p>
+        Eu te amo muito, minha princesa.
+        <br>
+        Esse presente foi feito com todo meu carinho.
+    </p>
+
+    <div style="font-size:45px;margin-top:25px">
+        🪻 🧸 💙 🧸 🪻
+    </div>
+
+</section>
+
+</div>
+
+</main>
+
+<div class="rodape">
+    Feito com muito amor para Kalyne 💙
+</div>
+
+<script>
+
+function abrirPresente() {
+    document.getElementById("presente").style.display = "block";
+
+    document.getElementById("presente").scrollIntoView({
+        behavior: "smooth"
+    });
+
+    criarFlores();
+}
+
+function criarFlores() {
+    const simbolos = ["🪻", "💙", "🧸", "🤍"];
+
+    for(let i = 0; i < 35; i++) {
+        let flor = document.createElement("div");
+
+        flor.className = "flor";
+        flor.innerHTML = simbolos[Math.floor(Math.random() * simbolos.length)];
+
+        flor.style.left = Math.random() * 100 + "vw";
+        flor.style.fontSize = (15 + Math.random() * 25) + "px";
+        flor.style.animationDuration = (4 + Math.random() * 6) + "s";
+        flor.style.animationDelay = Math.random() * 3 + "s";
+
+        document.body.appendChild(flor);
+
+        setTimeout(() => {
+            flor.remove();
+        }, 10000);
+    }
+}
+
+</script>
+
+</body>
+</html>
